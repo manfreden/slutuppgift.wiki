@@ -16,4 +16,9 @@
 
 9.tryck på befordra den här servern till en domänkontrollant.
 
-10.tryck i lägg till en yn skog och ge rotdomännamn 
+10.tryck i lägg till en yn skog och ge rotdomännamn.
+11.Skriv lösenord.
+
+12.
+
+13.NetBIOS-domännamn.
