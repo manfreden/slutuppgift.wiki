@@ -1,6 +1,5 @@
-1.
-
-2.använd din produktnyckeln.
+0.
+1.använd din produktnyckeln.
 
 3.välj operativsystem windows server 2016 standard (skrivbordsmiljö).
 
