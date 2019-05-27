@@ -22,4 +22,4 @@
 
 13.NetBIOS-domännamn.
 
-14.välj daabasmapp,loggfilsmapp och SYSVOL-mapp.
+14.välj databasmapp,loggfilsmapp och SYSVOL-mapp.
