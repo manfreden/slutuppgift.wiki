@@ -8,4 +8,4 @@
 
 5.serverval välj en server i serverpoolen
 
-6. Serverroller t
+6.Serverroller t
