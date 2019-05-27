@@ -8,3 +8,4 @@
 
 5.installation anpassningsbar.
 
+.sett ip
