@@ -8,6 +8,6 @@
 
 6.Välj vars du installera windows.
 
-7.jer användarnamn och Lösenord.
+7.ange användarnamn och Lösenord.
 
-8.sett ip och närmask.
+8.sätt ip och nätmask.
