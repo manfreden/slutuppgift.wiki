@@ -4,11 +4,11 @@
 
 3.Bocka in visa inte den här sidan igen.
 
-4.Rollbaserad installation.
+4.Välh Rollbaserad installation.
 
 5.Serverval välj en server i serverpoolen.
 
-6.Serverroller roller.
+6.Serverroller roller
 
 7.Välj serverroller active directory domain services och DNS-server.
 
