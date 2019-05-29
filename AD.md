@@ -16,10 +16,12 @@
 
 9.Tryck på befordra den här servern till en domänkontrollant.
 
-10.Tryck i lägg till en yn skog och ge rotdomännamn.
+10.Tryck i lägg till en ny skog och ange rotdomännamn.
 
 11.Skriv lösenord.
 
 13.NetBIOS-domännamn.
 
 14.Välj databasmapp,loggfilsmapp och SYSVOL-mapp.
+
+15.Tryck installera.
