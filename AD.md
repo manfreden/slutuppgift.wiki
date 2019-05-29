@@ -4,13 +4,13 @@
 
 3.Bocka in visa inte den här sidan igen.
 
-4.Välh Rollbaserad installation.
+4.Välj rollbaserad installation.
 
 5.Serverval välj en server i serverpoolen.
 
-6.Serverroller roller
+6.Serverroller, Lägg till roller Active Directory Domain Services och DNS-server.
 
-7.Välj serverroller active directory domain services och DNS-server.
+7.Tryck installera.
 
 8.Tryck på Meddelanden.
 
