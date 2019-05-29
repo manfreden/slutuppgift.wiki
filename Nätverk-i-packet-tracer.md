@@ -12,3 +12,5 @@ subnet mask 255.255.255.0
 max user 255 
 
 5.loginserver IP address 10.10.10.2 , loginserver subnet mask 255.255.255.0
+
+En av servrarna ska vara w
