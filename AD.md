@@ -25,3 +25,4 @@
 14.Välj databasmapp,loggfilsmapp och SYSVOL-mapp.
 
 15.Tryck installera.
+Anslut igen om sessionen kopplades från 
