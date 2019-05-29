@@ -4,9 +4,9 @@
 
 3.En av servrarna ska vara loginserver samt ha DNS
 
-4.DHCP
- default gateway 10.10.10.1
- DNS server 10.10.10.2
- start IP address 10.10.10.0
- subnet mask 255.255.255.0
- max user 255
+4.DHCP, 
+default gateway 10.10.10.1 
+DNS server 10.10.10.2 
+start IP address 10.10.10.0 
+subnet mask 255.255.255.0 
+max user 255 
